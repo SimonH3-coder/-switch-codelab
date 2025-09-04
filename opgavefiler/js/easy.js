@@ -56,9 +56,69 @@ myAnsverButton.addEventListener("click", (event) => {
   event.preventDefault();
   console.warn("opgave 3 og 4");
   /* din kode her.*/
+  let userAnswer2 = document.getElementById("InputTwo").value;
+  switch (userAnswer2) {
+    case "1":
+      //code block
+      console.log("for januar");
+      break;
+    case "2":
+      //code block
+      console.log("for februar");
+      break;
+    case "3":
+      //code block
+      console.log("for marts");
+      break;
+    case "4":
+      //code block
+      console.log("for april");
+      break;
+    case "5":
+      //code block
+      console.log("for maj");
+      break;
+    case "6":
+      //code block
+      console.log("for juni");
+      break;
+    case "7":
+      //code block
+      console.log("for juli");
+      break;
+    case "8":
+      //code block
+      console.log("for august");
+      break;
+    case "9":
+      //code block
+      console.log("for september");
+      break;
+    case "10":
+      //code block
+      console.log("for oktober");
+      break;
+    case "11":
+      //code block
+      console.log("for november");
+      break;
+    case "12":
+      //code block
+      console.log("for december");
+      break;
+    default:
+      console.log("Du har tastet et tal der ikke er en gyldig måned");
+      view("Du har tastet et tal der ikke er en gyldig måned");
+    //code block
+  }
+  /* din view function her */
+  function view(text2) {
+    const feedbackElement = document.getElementById("answerFeedbackTwo");
+    if (feedbackElement) {
+      feedbackElement.innerText = text2;
+    }
+  }
 });
-
-/* din view function her */
 
 // opgave 5
 myAnsverInput = document.getElementById("InputFive");
